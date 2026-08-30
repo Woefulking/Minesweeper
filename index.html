@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="game">
+            <div class="difficulties">
+                <button id="easy" type="button">Easy</button>
+                <button id="medium" type="button">Medium</button>
+                <button id="hard" type="button">Hard</button>
+            </div>
+            <div class="info">
+                <span id="mines"></span>
+                <button id="restart" type="button">
+                    <img id="restart-face" src="./images/default.png">
+                </button>
+                <span id="timer"></span>
+            </div>
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
